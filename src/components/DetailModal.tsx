@@ -83,7 +83,7 @@ const DetailModal: React.FC<DetailModalProps> = ({ open, onClose, product }) => 
             // Simulating API calls with setTimeout
             await new Promise((resolve) => setTimeout(resolve, 1000))
 
-            // Sample mock data Manaki istam vachina API calls tho cheskovachu
+            // Sample mock data
             setLocationData([
                 { sno: 1, city: "New York", district: "Manhattan", state: "NY", country: "USA" },
                 { sno: 2, city: "London", district: "Westminster", state: "England", country: "UK" },
